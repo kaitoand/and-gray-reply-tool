@@ -2,8 +2,8 @@
   "meta": {
     "year": 2026,
     "month": 12,
-    "today": "2026-12-10",
-    "generated_at": "2026-12-10T23:52:19.373123+09:00"
+    "today": "2026-12-11",
+    "generated_at": "2026-12-11T00:07:50.739641+09:00"
   },
   "staff": {
     "KAITO": {
@@ -98,25 +98,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "available",
-          "consult": {
-            "30": [],
-            "45": []
-          },
-          "groups": [
-            {
-              "label": "60分〜120分コース",
-              "times": [
-                "15:30"
-              ],
-              "slots": [
-                {
-                  "t": "15:30",
-                  "rm": 120
-                }
-              ]
-            }
-          ]
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -1679,12 +1662,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -2831,14 +2810,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -4095,16 +4068,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "16:30"
-            ],
-            "45": [
-              "16:30"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -5347,7 +5312,7 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -6582,7 +6547,7 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -7762,15 +7727,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "12:30",
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -9363,12 +9321,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -10913,12 +10867,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -12328,16 +12278,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "14:30"
-            ],
-            "45": [
-              "14:30"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -13876,16 +13818,8 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "16:45"
-            ],
-            "45": [
-              "16:45"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-11",
@@ -15404,7 +15338,7 @@
           "day": 10,
           "dow": "木",
           "dow_idx": 4,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
