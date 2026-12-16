@@ -2,8 +2,8 @@
   "meta": {
     "year": 2026,
     "month": 12,
-    "today": "2026-12-16",
-    "generated_at": "2026-12-16T23:46:38.277074+09:00"
+    "today": "2026-12-17",
+    "generated_at": "2026-12-17T00:02:11.700544+09:00"
   },
   "staff": {
     "KAITO": {
@@ -152,12 +152,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -1568,12 +1564,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -2661,7 +2653,7 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -3874,16 +3866,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "16:30"
-            ],
-            "45": [
-              "16:30"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -5084,16 +5068,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "10:00"
-            ],
-            "45": [
-              "10:00"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -6276,7 +6252,7 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -7440,14 +7416,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -8979,7 +8949,7 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -10451,18 +10421,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "10:00",
-              "14:00",
-              "17:00"
-            ],
-            "45": [
-              "14:00"
-            ]
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -11797,12 +11757,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -13267,25 +13223,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "available",
-          "consult": {
-            "30": [],
-            "45": []
-          },
-          "groups": [
-            {
-              "label": "60分〜120分コース",
-              "times": [
-                "12:00"
-              ],
-              "slots": [
-                {
-                  "t": "12:00",
-                  "rm": 120
-                }
-              ]
-            }
-          ]
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
@@ -14741,14 +14680,8 @@
           "day": 16,
           "dow": "水",
           "dow_idx": 3,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-17",
