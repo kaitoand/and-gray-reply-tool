@@ -2,8 +2,8 @@
   "meta": {
     "year": 2026,
     "month": 12,
-    "today": "2026-12-21",
-    "generated_at": "2026-12-21T23:46:47.019516+09:00"
+    "today": "2026-12-22",
+    "generated_at": "2026-12-22T00:02:21.722273+09:00"
   },
   "staff": {
     "KAITO": {
@@ -197,12 +197,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -1356,6 +1352,708 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 390
+                }
+              ]
+            },
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 390
+                }
+              ]
+            },
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 390
+                }
+              ]
+            },
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 420
+                },
+                {
+                  "t": "13:30",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 300
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1550,12 +2248,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -2432,6 +3126,573 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "10:00"
+            ],
+            "45": [
+              "10:00"
+            ]
+          }
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "16:30"
+            ],
+            "45": [
+              "16:30"
+            ]
+          }
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2626,12 +3887,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -3615,6 +4872,608 @@
             "30": [],
             "45": []
           }
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "12:30",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [
+              "16:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "11:00"
+              ],
+              "slots": [
+                {
+                  "t": "11:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "16:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "09:00",
+              "16:00"
+            ],
+            "45": [
+              "09:00"
+            ]
+          }
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "15:30"
+            ],
+            "45": [
+              "15:30"
+            ]
+          }
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "14:30"
+              ],
+              "slots": [
+                {
+                  "t": "14:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "14:30"
+              ],
+              "slots": [
+                {
+                  "t": "14:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "09:00"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "12:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "15:30"
+            ],
+            "45": [
+              "15:30"
+            ]
+          }
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "09:00",
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 450
+                },
+                {
+                  "t": "12:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "16:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "16:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "09:00"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "09:00"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "09:00",
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 450
+                },
+                {
+                  "t": "12:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "09:00",
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 450
+                },
+                {
+                  "t": "12:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "09:00",
+                "14:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 120
+                },
+                {
+                  "t": "14:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "09:00",
+                "12:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:00",
+                  "rm": 450
+                },
+                {
+                  "t": "12:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
         }
       ]
     },
@@ -3809,15 +5668,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "10:00",
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -4804,6 +6656,645 @@
           "dow_idx": 0,
           "status": "off",
           "groups": []
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [
+              "16:30"
+            ],
+            "45": [
+              "16:30"
+            ]
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:30",
+                  "rm": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "14:30"
+              ],
+              "slots": [
+                {
+                  "t": "14:30",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 360
+                }
+              ]
+            },
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4998,7 +7489,7 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -5997,6 +8488,687 @@
               "16:30"
             ]
           }
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "13:30"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 300
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "13:30"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6191,7 +9363,7 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -7062,6 +10234,750 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "10:00",
+              "13:00"
+            ],
+            "45": [
+              "10:00"
+            ]
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "16:30"
+            ],
+            "45": [
+              "16:30"
+            ]
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00",
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                },
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 360
+                }
+              ]
+            },
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
         }
       ]
     },
@@ -7256,12 +11172,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -8563,6 +12475,710 @@
             ],
             "45": []
           }
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00",
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                },
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:00"
+              ],
+              "slots": [
+                {
+                  "t": "13:00",
+                  "rm": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -8757,14 +13373,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -10006,6 +14616,694 @@
           "dow_idx": 0,
           "status": "off",
           "groups": []
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
         }
       ]
     },
@@ -10200,12 +15498,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -11327,6 +16621,715 @@
             ],
             "45": []
           }
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "09:30"
+              ],
+              "slots": [
+                {
+                  "t": "09:30",
+                  "rm": 120
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜180分コース",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 360
+                }
+              ]
+            },
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -11521,12 +17524,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -12766,6 +18765,667 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 360
+                }
+              ]
+            },
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 360
+                }
+              ]
+            },
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "15:00"
+              ],
+              "slots": [
+                {
+                  "t": "15:00",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 300
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "off",
+          "groups": []
         }
       ]
     },
@@ -12960,7 +19620,7 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -14180,6 +20840,716 @@
           "dow_idx": 0,
           "status": "off",
           "groups": []
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "12:00"
+              ],
+              "slots": [
+                {
+                  "t": "12:00",
+                  "rm": 330
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 300
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -14374,39 +21744,8 @@
           "day": 21,
           "dow": "月",
           "dow_idx": 1,
-          "status": "available",
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          },
-          "groups": [
-            {
-              "label": "なんでも",
-              "times": [
-                "09:30"
-              ],
-              "slots": [
-                {
-                  "t": "09:30",
-                  "rm": 210
-                }
-              ]
-            },
-            {
-              "label": "60分〜180分コース",
-              "times": [
-                "10:00"
-              ],
-              "slots": [
-                {
-                  "t": "10:00",
-                  "rm": 180
-                }
-              ]
-            }
-          ]
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-22",
@@ -15777,6 +23116,728 @@
                 "15:30"
               ],
               "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-01",
+          "month": 3,
+          "day": 1,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-02",
+          "month": 3,
+          "day": 2,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "month": 3,
+          "day": 3,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "month": 3,
+          "day": 4,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-05",
+          "month": 3,
+          "day": 5,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "month": 3,
+          "day": 6,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "16:30"
+            ],
+            "45": [
+              "16:30"
+            ]
+          },
+          "groups": [
+            {
+              "label": "60分〜150分コース",
+              "times": [
+                "11:30"
+              ],
+              "slots": [
+                {
+                  "t": "11:30",
+                  "rm": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-07",
+          "month": 3,
+          "day": 7,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "15:30",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "month": 3,
+          "day": 8,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-09",
+          "month": 3,
+          "day": 9,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "month": 3,
+          "day": 10,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "month": 3,
+          "day": 11,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-12",
+          "month": 3,
+          "day": 12,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "month": 3,
+          "day": 13,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "month": 3,
+          "day": 14,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 300
+                }
+              ]
+            },
+            {
+              "label": "60分〜90分コース",
+              "times": [
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "13:30",
+                  "rm": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "month": 3,
+          "day": 15,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-16",
+          "month": 3,
+          "day": 16,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "month": 3,
+          "day": 17,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "full",
+          "groups": [],
+          "consult": {
+            "30": [],
+            "45": []
+          }
+        },
+        {
+          "date": "2027-03-18",
+          "month": 3,
+          "day": 18,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-19",
+          "month": 3,
+          "day": 19,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-20",
+          "month": 3,
+          "day": 20,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [
+              "17:00"
+            ],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 210
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "month": 3,
+          "day": 21,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "14:00"
+              ],
+              "slots": [
+                {
+                  "t": "14:00",
+                  "rm": 210
+                }
+              ]
+            },
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "month": 3,
+          "day": 22,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-23",
+          "month": 3,
+          "day": 23,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "month": 3,
+          "day": 24,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "month": 3,
+          "day": 25,
+          "dow": "木",
+          "dow_idx": 4,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-26",
+          "month": 3,
+          "day": 26,
+          "dow": "金",
+          "dow_idx": 5,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "month": 3,
+          "day": 27,
+          "dow": "土",
+          "dow_idx": 6,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "month": 3,
+          "day": 28,
+          "dow": "日",
+          "dow_idx": 0,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-29",
+          "month": 3,
+          "day": 29,
+          "dow": "月",
+          "dow_idx": 1,
+          "status": "off",
+          "groups": []
+        },
+        {
+          "date": "2027-03-30",
+          "month": 3,
+          "day": 30,
+          "dow": "火",
+          "dow_idx": 2,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "なんでも",
+              "times": [
+                "10:00",
+                "13:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 450
+                },
+                {
+                  "t": "13:30",
+                  "rm": 240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "month": 3,
+          "day": 31,
+          "dow": "水",
+          "dow_idx": 3,
+          "status": "available",
+          "consult": {
+            "30": [],
+            "45": []
+          },
+          "groups": [
+            {
+              "label": "60分〜120分コース",
+              "times": [
+                "10:00",
+                "15:30"
+              ],
+              "slots": [
+                {
+                  "t": "10:00",
+                  "rm": 120
+                },
                 {
                   "t": "15:30",
                   "rm": 120
