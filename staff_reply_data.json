@@ -2,8 +2,8 @@
   "meta": {
     "year": 2026,
     "month": 12,
-    "today": "2026-12-26",
-    "generated_at": "2026-12-26T23:53:25.198357+09:00"
+    "today": "2026-12-27",
+    "generated_at": "2026-12-27T00:09:02.208814+09:00"
   },
   "staff": {
     "KAITO": {
@@ -242,7 +242,7 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -2232,14 +2232,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -3835,7 +3829,7 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -5523,12 +5517,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -7306,12 +7296,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -9109,7 +9095,7 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -10968,7 +10954,7 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -13134,12 +13120,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -15249,12 +15231,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -17192,7 +17170,7 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -19191,12 +19169,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
@@ -21206,14 +21180,8 @@
           "day": 26,
           "dow": "土",
           "dow_idx": 6,
-          "status": "full",
-          "groups": [],
-          "consult": {
-            "30": [
-              "17:00"
-            ],
-            "45": []
-          }
+          "status": "past",
+          "groups": []
         },
         {
           "date": "2026-12-27",
