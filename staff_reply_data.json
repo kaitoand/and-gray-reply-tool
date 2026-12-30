@@ -2,8 +2,8 @@
   "meta": {
     "year": 2026,
     "month": 12,
-    "today": "2026-12-30",
-    "generated_at": "2026-12-30T23:52:34.142450+09:00"
+    "today": "2026-12-31",
+    "generated_at": "2026-12-31T00:08:12.082895+09:00"
   },
   "staff": {
     "KAITO": {
@@ -278,7 +278,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -2249,7 +2249,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -3819,7 +3819,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -5487,7 +5487,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -7264,7 +7264,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -9004,7 +9004,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -10831,7 +10831,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -12871,7 +12871,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -14992,7 +14992,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -16912,7 +16912,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -18829,7 +18829,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -20813,7 +20813,7 @@
           "day": 30,
           "dow": "水",
           "dow_idx": 3,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
