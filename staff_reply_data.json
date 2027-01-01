@@ -2,8 +2,8 @@
   "meta": {
     "year": 2027,
     "month": 1,
-    "today": "2027-01-01",
-    "generated_at": "2027-01-01T23:59:33.974065+09:00"
+    "today": "2027-01-02",
+    "generated_at": "2027-01-02T00:15:10.987215+09:00"
   },
   "staff": {
     "KAITO": {
@@ -17,7 +17,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -1697,7 +1697,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -2988,7 +2988,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -4375,7 +4375,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -5873,7 +5873,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -7324,7 +7324,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -8881,7 +8881,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -10625,7 +10625,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -12454,7 +12454,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -14083,7 +14083,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -15708,7 +15708,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
@@ -17413,7 +17413,7 @@
           "day": 1,
           "dow": "金",
           "dow_idx": 5,
-          "status": "off",
+          "status": "past",
           "groups": []
         },
         {
